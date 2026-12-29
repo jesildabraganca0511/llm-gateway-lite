@@ -1,0 +1,17 @@
+[project]
+name = "llm-gateway-lite"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Jesilda Braganca", email = "jesildabraganca@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+llm-gateway-lite = "llm_gateway_lite:main"
+
+[build-system]
+requires = ["uv_build>=0.12.14,<0.13.0"]
+build-backend = "uv_build"
