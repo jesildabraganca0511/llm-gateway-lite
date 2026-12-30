@@ -7,7 +7,11 @@ authors = [
     { name = "Jesilda Braganca", email = "jesildabraganca@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "fastapi>=0.170.4",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+]
 
 [project.scripts]
 llm-gateway-lite = "llm_gateway_lite:main"
