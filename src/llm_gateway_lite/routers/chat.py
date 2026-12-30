@@ -16,6 +16,7 @@ chat_router=APIRouter(
     
 )
 
+
 @chat_router.post("")
 async def chat_with_groq(request:RequestModel):
     async with AsyncClient(timeout=0.4) as client:
