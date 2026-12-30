@@ -5,8 +5,7 @@ from .config import Settings
 from .routers import chat
 from fastapi.responses import JSONResponse
 
-from .exceptions import LlmFailure,LlmTimeout
-
+from .exceptions.exceptions import LlmFailure, LlmTimeout
 app=FastAPI()
 
 @app.get("/health")

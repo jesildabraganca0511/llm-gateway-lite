@@ -7,5 +7,6 @@ class RequestModel(BaseModel):
 
 class ResponseModel(BaseModel):
     answer: str =Field(max_length=1000)
-    model_latency: float=Field(gt=0)
+    llm_model:str
+    latency: float=Field(gt=0)
 
